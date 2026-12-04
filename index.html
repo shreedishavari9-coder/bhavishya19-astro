@@ -60,6 +60,51 @@ border-radius:12px;border-left:4px solid var(--gold);
 }
 .number{font-size:30px;color:var(--gold);font-weight:bold}
 footer{text-align:center;padding:25px;color:var(--muted)}
+<section id="kundliStyles" style="max-width:850px;margin:35px auto;padding:20px;color:#fff5df;font-family:Arial,sans-serif;">
+<h2 style="text-align:center;color:#e7bd68;">🔱 अपनी कुंडली शैली चुनें</h2>
+<p style="text-align:center;color:#c2c9d6;">उत्तर भारतीय और दक्षिण भारतीय कुंडली</p>
+
+<div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px 0;">
+<button onclick="showChart('north')" style="padding:12px 20px;background:#e7bd68;border:0;border-radius:20px;font-weight:bold;cursor:pointer;">उत्तर भारतीय</button>
+<button onclick="showChart('south')" style="padding:12px 20px;background:#e7bd68;border:0;border-radius:20px;font-weight:bold;cursor:pointer;">दक्षिण भारतीय</button>
+</div>
+
+<div id="northChart" style="display:none;">
+<h3 style="text-align:center;color:#e7bd68;">उत्तर भारतीय कुंडली</h3>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);max-width:500px;margin:auto;aspect-ratio:1;border:2px solid #e7bd68;">
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 1</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 2</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 3</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 4</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 12</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;grid-column:span 2;">लग्न</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 5</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 11</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 10</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 9</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">भाव 8</div>
+</div>
+</div>
+
+<div id="southChart" style="display:none;">
+<h3 style="text-align:center;color:#e7bd68;">दक्षिण भारतीय कुंडली</h3>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);max-width:500px;margin:auto;aspect-ratio:1;border:2px solid #e7bd68;">
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">मेष</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">वृषभ</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">मिथुन</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">कर्क</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">मीन</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;grid-column:span 2;grid-row:span 2;">जन्म कुंडली</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">सिंह</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">कुंभ</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">मकर</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">धनु</div>
+<div style="border:1px solid #e7bd68;padding:12px;text-align:center;">वृश्चिक</div>
+</div>
+</div>
+<p style="text-align:center;color:#c2c9d6;font-size:13px;">यह अभी कुंडली का प्रारूप है। ग्रहों की वास्तविक स्थिति अगले चरण में जोड़ी जाएगी।</p>
+</section>
+
 </style>
 </head>
 <body>
@@ -233,6 +278,18 @@ html+='<div style="padding:10px;margin:7px 0;border:1px solid #e7bd68;border-rad
 
 document.getElementById('houses').innerHTML=html;
 document.getElementById('kundliResult').style.display='block';
+}
+
+function showChart(style){
+document.getElementById('northChart').style.display =
+style==='north'?'block':'none';
+
+document.getElementById('southChart').style.display =
+style==='south'?'block':'none';
+
+document.getElementById('kundliStyles').scrollIntoView({
+behavior:'smooth'
+});
 }
 </script>
 
