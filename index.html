@@ -113,6 +113,33 @@ footer{text-align:center;padding:25px;color:var(--muted)}
 </div>
 </div>
 
+<section id="kundli" style="max-width:700px;margin:35px auto;padding:25px;background:#142642;color:#fff5df;border:1px solid #e7bd68;border-radius:18px;font-family:Arial,sans-serif;">
+<h2 style="color:#e7bd68;text-align:center;">🔱 अपनी जन्म कुंडली बनाएँ</h2>
+<p style="text-align:center;color:#c2c9d6;">अपना सही जन्म विवरण भरें</p>
+
+<label>नाम</label>
+<input id="kname" type="text" placeholder="अपना नाम" style="width:100%;padding:12px;margin:8px 0;background:#09162a;color:white;border-radius:8px;">
+
+<label>जन्म तारीख</label>
+<input id="kdob" type="date" style="width:100%;padding:12px;margin:8px 0;background:#09162a;color:white;border-radius:8px;">
+
+<label>जन्म समय</label>
+<input id="ktime" type="time" style="width:100%;padding:12px;margin:8px 0;background:#09162a;color:white;border-radius:8px;">
+
+<label>जन्म स्थान</label>
+<input id="kplace" type="text" placeholder="जैसे दिल्ली, भारत" style="width:100%;padding:12px;margin:8px 0;background:#09162a;color:white;border-radius:8px;">
+
+<button onclick="makeKundli()" style="width:100%;padding:14px;background:#e7bd68;color:#172033;border:0;border-radius:25px;font-weight:bold;margin-top:15px;cursor:pointer;">मेरी कुंडली बनाएँ</button>
+
+<div id="kundliResult" style="display:none;margin-top:22px;padding:15px;background:#09162a;border-radius:12px;">
+<h3 style="color:#e7bd68;">आपकी जन्म जानकारी</h3>
+<p id="kdetails"></p>
+<h3 style="color:#e7bd68;">कुंडली के 12 भाव</h3>
+<div id="houses"></div>
+<p style="color:#c2c9d6;font-size:13px;">नोट: यह प्रारंभिक प्रारूप है। वास्तविक लग्न, ग्रह स्थिति और भावों की गणना अभी उपलब्ध नहीं है।</p>
+</div>
+</section>
+
 <footer>© 2026 BHAVISHYA19 | आपका भविष्य, आपकी दिशा</footer>
 
 <script>
@@ -180,6 +207,32 @@ document.getElementById('bhagyankText').textContent=meanings[bhagyank];
 document.getElementById('naamankText').textContent=meanings[naamank];
 
 document.getElementById('result').style.display='block';
+}
+
+function makeKundli(){
+const name=document.getElementById('kname').value.trim();
+const dob=document.getElementById('kdob').value;
+const time=document.getElementById('ktime').value;
+const place=document.getElementById('kplace').value.trim();
+
+if(!name || !dob || !time || !place){
+alert('कृपया सभी विवरण भरें।');
+return;
+}
+
+document.getElementById('kdetails').innerHTML=
+'<b>नाम:</b> '+name+
+'<br><b>जन्म तारीख:</b> '+dob+
+'<br><b>जन्म समय:</b> '+time+
+'<br><b>जन्म स्थान:</b> '+place;
+
+let html='';
+for(let i=1;i<=12;i++){
+html+='<div style="padding:10px;margin:7px 0;border:1px solid #e7bd68;border-radius:8px;">भाव '+i+' — ग्रहों और राशि की गणना अगले चरण में जोड़ी जाएगी।</div>';
+}
+
+document.getElementById('houses').innerHTML=html;
+document.getElementById('kundliResult').style.display='block';
 }
 </script>
 
