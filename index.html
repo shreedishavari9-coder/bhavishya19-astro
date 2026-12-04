@@ -4,516 +4,200 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BHAVISHYA19 | आपका भविष्य, आपकी दिशा</title>
-
+<title>BHAVISHYA19 - Astrology & Numerology</title>
+<meta name="description" content="BHAVISHYA19 पर जानें अंक ज्योतिष, कुंडली, राशिफल और ज्योतिष की जानकारी।">
 <style>
-:root {
-  --bg: #081326;
-  --panel: #101f38;
-  --gold: #e7bd68;
-  --cream: #fff5df;
-  --muted: #c2c9d6;
-  --border: #35445e;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--cream);
-  font-family: Arial, sans-serif;
-}
-
-header {
-  text-align: center;
-  padding: 28px 15px;
-  background: #0d1b31;
-  border-bottom: 1px solid var(--gold);
-}
-
-.brand {
-  color: var(--gold);
-  font-size: 34px;
-  font-weight: bold;
-  letter-spacing: 3px;
-}
-
-header p {
-  color: var(--muted);
-  letter-spacing: 2px;
-  font-size: 12px;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  padding: 15px;
-}
-
-nav a {
-  color: var(--cream);
-  text-decoration: none;
-  padding: 9px 14px;
-  border: 1px solid var(--border);
-  border-radius: 20px;
-}
-
-nav a:hover {
-  background: var(--gold);
-  color: #081326;
-}
-
-.hero {
-  text-align: center;
-  padding: 55px 15px;
-  background: linear-gradient(135deg, #101f38, #081326);
-}
-
-.hero h1 {
-  color: var(--gold);
-  font-size: 32px;
-}
-
-.hero p {
-  color: var(--muted);
-  line-height: 1.7;
-}
-
-.container {
-  max-width: 950px;
-  margin: auto;
-  padding: 20px;
-}
-
-.section {
-  background: var(--panel);
-  margin: 25px 0;
-  padding: 25px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-}
-
-h2 {
-  color: var(--gold);
-  text-align: center;
-}
-
-label {
-  display: block;
-  margin: 13px 0 6px;
-}
-
-input, select {
-  width: 100%;
-  padding: 13px;
-  border-radius: 7px;
-  border: 1px solid var(--border);
-  background: #081326;
-  color: white;
-  font-size: 15px;
-}
-
-button {
-  background: var(--gold);
-  color: #081326;
-  border: none;
-  padding: 12px 20px;
-  margin-top: 18px;
-  border-radius: 7px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #f5d58e;
-}
-
-.result {
-  margin-top: 20px;
-  padding: 18px;
-  border: 1px solid var(--gold);
-  border-radius: 9px;
-  line-height: 1.8;
-  display: none;
-}
-
-.chart-buttons {
-  text-align: center;
-  margin: 20px 0;
-}
-
-.chart {
-  display: none;
-  max-width: 460px;
-  margin: 20px auto;
-  border: 2px solid var(--gold);
-  background: #fff5df;
-  color: #17233a;
-  padding: 5px;
-}
-
-.north-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(4, 85px);
-  gap: 2px;
-}
-
-.north-grid div,
-.south-grid div {
-  border: 1px solid #a7833c;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-size: 13px;
-  padding: 5px;
-}
-
-.south-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(4, 85px);
-  gap: 2px;
-}
-
-.chart-center {
-  background: #f0dfb9;
-  font-weight: bold;
-  color: #6e4a12;
-}
-
-.note {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.7;
-  text-align: center;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: var(--muted);
-  border-top: 1px solid var(--border);
-  margin-top: 30px;
-}
-
-@media(max-width:600px) {
-  .brand { font-size: 27px; }
-  .hero h1 { font-size: 25px; }
-  .section { padding: 17px; }
-  .north-grid, .south-grid {
-    grid-template-rows: repeat(4, 65px);
-  }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080f20;color:#fff;line-height:1.6}
+header{background:#101b32;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #b89548}
+.logo{font-size:25px;font-weight:bold;color:#e9c66c}
+nav a{color:#fff;text-decoration:none;margin:8px;font-size:14px}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(135deg,#101b32,#252044)}
+.hero h1{font-size:38px;color:#f0ce79;margin-bottom:12px}
+.hero p{color:#ddd;margin-bottom:22px}
+.btn{display:inline-block;background:#d9b45d;color:#101525;padding:11px 22px;border-radius:7px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.section{padding:40px 5%;max-width:1150px;margin:auto}
+.section h2{text-align:center;color:#edcb78;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#121e35;padding:22px;border:1px solid #35415a;border-radius:12px}
+.card h3{color:#e9c66c;margin-bottom:8px}
+.card p{color:#cbd2df;font-size:14px}
+input,select{width:100%;padding:12px;margin:8px 0 15px;background:#0a1428;border:1px solid #53617b;border-radius:7px;color:white}
+label{color:#e5c875;font-size:14px}
+.result{background:#0a1428;border:1px solid #b89548;padding:15px;border-radius:8px;margin-top:15px;min-height:45px}
+.chart{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:15px}
+.chart div{background:#26334c;border:1px solid #d1ad5c;padding:16px 5px;text-align:center;font-size:13px;min-height:65px}
+footer{text-align:center;padding:25px;background:#101b32;color:#aaa;margin-top:30px}
+.small{font-size:12px;color:#aaa}
+@media(max-width:600px){.hero h1{font-size:29px}nav{margin-top:10px}}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="brand">BHAVISHYA19</div>
-  <p>VEDIC ASTROLOGY • NUMEROLOGY</p>
+<div class="logo">✦ BHAVISHYA19</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#kundli">Kundli</a>
+<a href="#numerology">Numerology</a>
+<a href="#horoscope">Rashifal</a>
+<a href="#services">Services</a>
+</nav>
 </header>
 
-<nav>
-  <a href="#home">होम</a>
-  <a href="#numerology">अंक ज्योतिष</a>
-  <a href="#kundli">जन्म कुंडली</a>
-  <a href="#about">हमारे बारे में</a>
-</nav>
-
-<div class="hero" id="home">
-  <h1>आपका भविष्य, आपकी दिशा</h1>
-  <p>
-    वैदिक ज्योतिष और अंक ज्योतिष की दुनिया में आपका स्वागत है।<br>
-    अपने जन्म विवरण के आधार पर जानिए अंक ज्योतिष की जानकारी।
-  </p>
-  <a href="#numerology">
-    <button>अपना अंक जानें</button>
-  </a>
-</div>
-
-<div class="container">
-
-  <section class="section" id="numerology">
-    <h2>🔢 अंक ज्योतिष कैलकुलेटर</h2>
-    <p class="note">अपना नाम और जन्मतिथि भरें।</p>
-
-    <label>आपका नाम</label>
-    <input type="text" id="numName" placeholder="अपना नाम लिखें">
-
-    <label>जन्म तारीख</label>
-    <input type="date" id="numDate">
-
-    <button onclick="calculateNumerology()">गणना करें</button>
-
-    <div class="result" id="numResult"></div>
-    <p class="note">नामांक की गणना के लिए अंग्रेज़ी अक्षरों का उपयोग करें।</p>
-  </section>
-
-  <section class="section" id="kundli">
-    <h2>🪔 जन्म कुंडली विवरण</h2>
-    <p class="note">अपनी जन्म जानकारी भरें।</p>
-
-    <label>पूरा नाम</label>
-    <input type="text" id="birthName" placeholder="अपना नाम">
-
-    <label>जन्म तारीख</label>
-    <input type="date" id="birthDate">
-
-    <label>जन्म का समय</label>
-    <input type="time" id="birthTime">
-
-    <label>जन्म स्थान</label>
-    <input type="text" id="birthPlace" placeholder="शहर और राज्य">
-
-    <button onclick="showKundli()">कुंडली विवरण देखें</button>
-
-    <div class="result" id="kundliResult"></div>
-  </section>
-
-  <section class="section" id="kundliStyles">
-    <h2>कुंडली चार्ट शैली चुनें</h2>
-
-    <div class="chart-buttons">
-      <button onclick="showChart('north')">उत्तर भारतीय शैली</button>
-      <button onclick="showChart('south')">दक्षिण भारतीय शैली</button>
-    </div>
-
-    <div class="chart" id="northChart">
-      <h3 style="text-align:center">उत्तर भारतीय कुंडली</h3>
-      <div class="north-grid">
-        <div>भाव 1</div>
-        <div>भाव 2</div>
-        <div>भाव 3</div>
-        <div>भाव 4</div>
-        <div>भाव 12</div>
-        <div class="chart-center" style="grid-column:span 2;grid-row:span 2">BHAVISHYA19</div>
-        <div>भाव 5</div>
-        <div>भाव 11</div>
-        <div>भाव 8</div>
-        <div>भाव 6</div>
-        <div>भाव 10</div>
-        <div>भाव 9</div>
-        <div>भाव 7</div>
-      </div>
-    </div>
-
-    <div class="chart" id="southChart">
-      <h3 style="text-align:center">दक्षिण भारतीय कुंडली</h3>
-      <div class="south-grid">
-        <div>भाव 1</div>
-        <div>भाव 2</div>
-        <div>भाव 3</div>
-        <div>भाव 4</div>
-        <div>भाव 12</div>
-        <div class="chart-center" style="grid-column:span 2;grid-row:span 2">
-          BHAVISHYA19
-        </div>
-        <div>भाव 5</div>
-        <div>भाव 11</div>
-        <div>भाव 8</div>
-        <div>भाव 6</div>
-        <div>भाव 10</div>
-        <div>भाव 9</div>
-        <div>भाव 7</div>
-      </div>
-    </div>
-
-    <p class="note">
-      ये अभी 12 भावों का नमूना चार्ट है। इसमें ग्रहों की वास्तविक स्थिति नहीं दिखाई गई है।
-    </p>
-  </section>
-
-<section class="section" id="horoscope">
-  <h2>🌟 आज का राशिफल – 12 राशियाँ</h2>
-  <p class="note">अपनी राशि चुनें और आज का राशिफल पढ़ें।</p>
-
-  <label>अपनी राशि चुनें</label>
-  <select id="rashiSelect" onchange="showHoroscope()">
-    <option value="">-- राशि चुनें --</option>
-    <option value="mesh">मेष ♈</option>
-    <option value="vrishabh">वृषभ ♉</option>
-    <option value="mithun">मिथुन ♊</option>
-    <option value="kark">कर्क ♋</option>
-    <option value="singh">सिंह ♌</option>
-    <option value="kanya">कन्या ♍</option>
-    <option value="tula">तुला ♎</option>
-    <option value="vrishchik">वृश्चिक ♏</option>
-    <option value="dhanu">धनु ♐</option>
-    <option value="makar">मकर ♑</option>
-    <option value="kumbh">कुंभ ♒</option>
-    <option value="meen">मीन ♓</option>
-  </select>
-
-  <div class="result" id="horoscopeResult"></div>
+<section class="hero" id="home">
+<h1>आपका भविष्य, आपकी नई दिशा</h1>
+<p>ज्योतिष • अंक ज्योतिष • कुंडली • राशिफल</p>
+<p>अपने जन्म विवरण के आधार पर ज्योतिष की दुनिया को जानें।</p>
+<a class="btn" href="#kundli">अपनी कुंडली देखें</a>
 </section>
 
-  <section class="section" id="about">
-    <h2>BHAVISHYA19 के बारे में</h2>
-    <p style="line-height:1.8;text-align:center">
-      BHAVISHYA19 का उद्देश्य ज्योतिष और अंक ज्योतिष की जानकारी को सरल भाषा में उपलब्ध कराना है।
-      हम इस वेबसाइट को धीरे-धीरे नए उपयोगी फीचर्स के साथ विकसित करेंगे।
-    </p>
-  </section>
-
+<section class="section" id="services">
+<h2>हमारी ज्योतिष सेवाएँ</h2>
+<div class="grid">
+<div class="card"><h3>🔮 जन्म कुंडली</h3><p>जन्म विवरण और कुंडली की जानकारी।</p></div>
+<div class="card"><h3>🔢 अंक ज्योतिष</h3><p>मूलांक, भाग्यांक और नामांक जानें।</p></div>
+<div class="card"><h3>❤️ कुंडली मिलान</h3><p>विवाह के लिए कुंडली मिलान सुविधा।</p></div>
+<div class="card"><h3>🌙 दैनिक राशिफल</h3><p>12 राशियों का दैनिक राशिफल।</p></div>
+<div class="card"><h3>📅 पंचांग</h3><p>तिथि, नक्षत्र और शुभ मुहूर्त की जानकारी।</p></div>
+<div class="card"><h3>🪐 ग्रह जानकारी</h3><p>नवग्रह और ज्योतिष से जुड़ी जानकारी।</p></div>
 </div>
+</section>
+
+<section class="section" id="kundli">
+<h2>अपनी जन्म जानकारी भरें</h2>
+<div class="card">
+<label>आपका नाम</label>
+<input id="personName" placeholder="अपना नाम लिखें">
+<label>जन्म तारीख</label>
+<input id="birthDate" type="date">
+<label>जन्म का समय</label>
+<input id="birthTime" type="time">
+<label>जन्म स्थान</label>
+<input id="birthPlace" placeholder="शहर और राज्य लिखें">
+<button class="btn" onclick="showKundli()">जन्म विवरण देखें</button>
+<div class="result" id="kundliResult">आपकी जानकारी यहाँ दिखाई देगी।</div>
+<p class="small">ध्यान दें: यह अभी जन्म विवरण दिखाने वाला प्रारंभिक रूप है, वास्तविक ग्रह स्थिति की गणना नहीं करता।</p>
+</div>
+</section>
+
+<section class="section" id="numerology">
+<h2>अंक ज्योतिष कैलकुलेटर</h2>
+<div class="card">
+<label>जन्म तारीख</label>
+<input type="date" id="numDate">
+<label>पूरा नाम (English में)</label>
+<input id="numName" placeholder="Enter name in English">
+<button class="btn" onclick="calculateNumerology()">अंक जानें</button>
+<div class="result" id="numResult">आपका मूलांक, भाग्यांक और नामांक यहाँ दिखेगा।</div>
+</div>
+</section>
+
+<section class="section" id="horoscope">
+<h2>दैनिक राशिफल</h2>
+<div class="card">
+<label>अपनी राशि चुनें</label>
+<select id="rashiSelect" onchange="showHoroscope()">
+<option value="">राशि चुनें</option>
+<option>मेष</option><option>वृषभ</option><option>मिथुन</option>
+<option>कर्क</option><option>सिंह</option><option>कन्या</option>
+<option>तुला</option><option>वृश्चिक</option><option>धनु</option>
+<option>मकर</option><option>कुंभ</option><option>मीन</option>
+</select>
+<div class="result" id="horoscopeResult">अपनी राशि चुनें।</div>
+<p class="small">यह सामान्य नमूना राशिफल है, लाइव ग्रह गोचर पर आधारित नहीं है।</p>
+</div>
+</section>
+
+<section class="section">
+<h2>कुंडली चार्ट का नमूना</h2>
+<div class="card">
+<p>उत्तर भारतीय शैली – प्रारंभिक नमूना</p>
+<div class="chart">
+<div>भाव 12</div><div>भाव 1</div><div>भाव 2</div>
+<div>भाव 11</div><div>लग्न</div><div>भाव 3</div>
+<div>भाव 10</div><div>भाव 9</div><div>भाव 4</div>
+<div>भाव 8</div><div>भाव 7</div><div>भाव 6</div>
+</div>
+<p class="small">यह केवल चार्ट का नमूना है। इसमें वास्तविक ग्रहों की स्थिति अभी नहीं दिखाई जाती।</p>
+</div>
+</section>
+
+<section class="section">
+<h2>BHAVISHYA19 के बारे में</h2>
+<div class="card">
+<p>BHAVISHYA19 एक ज्योतिष और अंक ज्योतिष प्लेटफॉर्म बनाने की शुरुआत है। हमारा उद्देश्य एक ही जगह पर कुंडली, राशिफल, अंक ज्योतिष और ज्योतिष संबंधी उपयोगी सुविधाएँ उपलब्ध कराना है।</p>
+</div>
+</section>
 
 <footer>
-  © 2026 BHAVISHYA19 | आपका भविष्य, आपकी दिशा
+<p>© 2026 BHAVISHYA19 | Astrology & Numerology</p>
+<p class="small">ज्योतिष संबंधी जानकारी और सामान्य मार्गदर्शन के लिए।</p>
 </footer>
 
 <script>
-function showHoroscope() {
-  const rashi = document.getElementById("rashiSelect").value;
-  const result = document.getElementById("horoscopeResult");
-
-  const predictions = {
-    mesh: ["मेष राशि", "आज नए काम की शुरुआत के लिए अच्छा दिन है।", "धैर्य से काम लें।", "खर्च पर नियंत्रण रखें।"],
-    vrishabh: ["वृषभ राशि", "परिवार में सुखद वातावरण रह सकता है।", "काम में जल्दबाजी न करें।", "बचत पर ध्यान दें।"],
-    mithun: ["मिथुन राशि", "नई जानकारी और सीखने के अवसर मिल सकते हैं।", "बातचीत में स्पष्टता रखें।", "सोच-समझकर निर्णय लें।"],
-    kark: ["कर्क राशि", "परिवार के साथ समय बिताने का अवसर मिलेगा।", "भावनाओं में बहकर निर्णय न लें।", "अनावश्यक खर्च से बचें।"],
-    singh: ["सिंह राशि", "आत्मविश्वास के साथ काम करें।", "दूसरों की सलाह भी सुनें।", "योजना बनाकर खर्च करें।"],
-    kanya: ["कन्या राशि", "रुके हुए काम पूरे करने पर ध्यान दें।", "छोटी बातों की चिंता न करें।", "बजट का ध्यान रखें।"],
-    tula: ["तुला राशि", "साझेदारी और रिश्तों में संतुलन रखें।", "विवाद से दूर रहें।", "आर्थिक योजना पर ध्यान दें।"],
-    vrishchik: ["वृश्चिक राशि", "मेहनत का अच्छा परिणाम मिल सकता है।", "गुस्से पर नियंत्रण रखें।", "बड़े खर्च सोचकर करें।"],
-    dhanu: ["धनु राशि", "नई योजनाओं पर विचार करने का दिन है।", "अधूरी जानकारी पर भरोसा न करें।", "बचत को प्राथमिकता दें।"],
-    makar: ["मकर राशि", "काम में अनुशासन से लाभ मिलेगा।", "आराम के लिए भी समय निकालें।", "आर्थिक फैसले सोचकर लें।"],
-    kumbh: ["कुंभ राशि", "नए विचार काम आ सकते हैं।", "अपनी बात विनम्रता से रखें।", "निवेश से पहले जानकारी लें।"],
-    meen: ["मीन राशि", "रचनात्मक कामों में मन लग सकता है।", "जरूरी काम टालें नहीं।", "आय और खर्च का हिसाब रखें।"]
-  };
-
-  if (!rashi) {
-    result.style.display = "none";
-    return;
-  }
-
-  const p = predictions[rashi];
-
-  result.innerHTML =
-    "<h3>" + p[0] + "</h3>" +
-    "<b>आज का दिन:</b> " + p[1] + "<br>" +
-    "<b>सलाह:</b> " + p[2] + "<br>" +
-    "<b>धन:</b> " + p[3] +
-    "<p class='note'>यह सामान्य ज्योतिषीय मनोरंजन हेतु नमूना राशिफल है।</p>";
-
-  result.style.display = "block";
+function reduceNumber(n){
+while(n>9 && n!==11 && n!==22 && n!==33){
+n=String(n).split('').reduce((a,b)=>a+Number(b),0);
+}
+return n;
 }
 
-function reduceNumber(number) {
-  while (number > 9 && number !== 11 && number !== 22) {
-    number = String(number)
-      .split("")
-      .reduce((sum, digit) => sum + Number(digit), 0);
-  }
-  return number;
+function calculateNumerology(){
+let date=document.getElementById('numDate').value;
+let name=document.getElementById('numName').value.trim().toUpperCase();
+if(!date){alert('कृपया जन्म तारीख भरें।');return;}
+let parts=date.split('-');
+let day=Number(parts[2]);
+let total=parts.join('').split('').reduce((a,b)=>a+Number(b),0);
+let mulank=reduceNumber(day);
+let bhagyank=reduceNumber(total);
+let naamank=0;
+for(let c of name){
+if(c>='A'&&c<='Z') naamank+=(c.charCodeAt(0)-64);
+}
+naamank=naamank?reduceNumber(naamank):'नाम दर्ज नहीं';
+document.getElementById('numResult').innerHTML=
+'मूलांक: '+mulank+'<br>भाग्यांक: '+bhagyank+'<br>नामांक: '+naamank;
 }
 
-function calculateNumerology() {
-  const name = document.getElementById("numName").value.trim();
-  const dateValue = document.getElementById("numDate").value;
-  const result = document.getElementById("numResult");
-
-  if (!name || !dateValue) {
-    alert("कृपया नाम और जन्म तारीख भरें।");
-    return;
-  }
-
-  const parts = dateValue.split("-");
-  const day = Number(parts[2]);
-
-  const mulank = reduceNumber(
-    String(day).split("").reduce((a, b) => a + Number(b), 0)
-  );
-
-  const fullDate = dateValue.replaceAll("-", "");
-  const bhagyank = reduceNumber(
-    fullDate.split("").reduce((a, b) => a + Number(b), 0)
-  );
-
-  const letters = name.toUpperCase().replace(/[^A-Z]/g, "");
-  const letterValues = {
-    A:1, I:1, J:1, Q:1, Y:1,
-    B:2, K:2, R:2,
-    C:3, G:3, L:3, S:3,
-    D:4, M:4, T:4,
-    E:5, H:5, N:5, X:5,
-    U:6, V:6, W:6,
-    O:7, Z:7,
-    F:8, P:8
-  };
-
-  let nameTotal = 0;
-  for (const letter of letters) {
-    nameTotal += letterValues[letter] || 0;
-  }
-
-  const naamank = letters.length ? reduceNumber(nameTotal) : "—";
-
-  result.style.display = "block";
-  result.innerHTML =
-    "<h3>आपका अंक ज्योतिष परिणाम</h3>" +
-    "<b>नाम:</b> " + escapeHTML(name) + "<br>" +
-    "<b>मूलांक:</b> " + mulank + "<br>" +
-    "<b>भाग्यांक:</b> " + bhagyank + "<br>" +
-    "<b>नामांक:</b> " + naamank;
+function showKundli(){
+let name=document.getElementById('personName').value.trim();
+let date=document.getElementById('birthDate').value;
+let time=document.getElementById('birthTime').value;
+let place=document.getElementById('birthPlace').value.trim();
+if(!name||!date||!time||!place){alert('कृपया सभी जानकारी भरें।');return;}
+document.getElementById('kundliResult').innerHTML=
+'नाम: '+escapeHTML(name)+'<br>जन्म तारीख: '+escapeHTML(date)+
+'<br>जन्म समय: '+escapeHTML(time)+'<br>जन्म स्थान: '+escapeHTML(place)+
+'<br><br>आपकी जानकारी प्राप्त हुई। वास्तविक कुंडली गणना अगली सुविधा में जोड़ी जाएगी।';
 }
 
-function escapeHTML(value) {
-  return value.replace(/[&<>"']/g, function(char) {
-    return {
-      "&":"&amp;",
-      "<":"&lt;",
-      ">":"&gt;",
-      '"':"&quot;",
-      "'":"&#39;"
-    }[char];
-  });
+function escapeHTML(s){
+return s.replace(/[&<>"']/g,function(c){
+return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+});
 }
 
-function showKundli() {
-  const name = document.getElementById("birthName").value.trim();
-  const date = document.getElementById("birthDate").value;
-  const time = document.getElementById("birthTime").value;
-  const place = document.getElementById("birthPlace").value.trim();
-  const result = document.getElementById("kundliResult");
-
-  if (!name || !date || !time || !place) {
-    alert("कृपया सभी जन्म विवरण भरें।");
-    return;
-  }
-
-  result.style.display = "block";
-  result.innerHTML =
-    "<h3>आपके जन्म विवरण</h3>" +
-    "<b>नाम:</b> " + escapeHTML(name) + "<br>" +
-    "<b>जन्म तारीख:</b> " + escapeHTML(date) + "<br>" +
-    "<b>जन्म समय:</b> " + escapeHTML(time) + "<br>" +
-    "<b>जन्म स्थान:</b> " + escapeHTML(place) +
-    "<p>यह जन्म विवरण का प्रारंभिक नमूना है। सटीक ग्रह स्थिति और लग्न गणना अभी उपलब्ध नहीं है।</p>";
-
-  result.scrollIntoView({behavior:"smooth", block:"center"});
-}
-
-function showChart(style) {
-  document.getElementById("northChart").style.display =
-    style === "north" ? "block" : "none";
-
-  document.getElementById("southChart").style.display =
-    style === "south" ? "block" : "none";
-
-  document.getElementById("kundliStyles").scrollIntoView({
-    behavior:"smooth",
-    block:"start"
-  });
+function showHoroscope(){
+let r=document.getElementById('rashiSelect').value;
+let messages={
+'मेष':'आज नए काम की योजना बनाने के लिए अच्छा दिन हो सकता है। जल्दबाजी से बचें।',
+'वृषभ':'धन और काम से जुड़े मामलों में सोच-समझकर निर्णय लें।',
+'मिथुन':'बातचीत और नए संपर्क आपके लिए उपयोगी हो सकते हैं।',
+'कर्क':'परिवार और काम के बीच संतुलन बनाए रखें।',
+'सिंह':'आत्मविश्वास रखें और अपने काम पर ध्यान दें।',
+'कन्या':'काम को व्यवस्थित तरीके से पूरा करने का प्रयास करें।',
+'तुला':'रिश्तों में धैर्य और स्पष्ट बातचीत रखें।',
+'वृश्चिक':'नए निर्णय लेने से पहले पूरी जानकारी लें।',
+'धनु':'सीखने और नई योजनाओं पर विचार करने का दिन है।',
+'मकर':'लगातार प्रयास से काम आगे बढ़ सकता है।',
+'कुंभ':'नए विचारों पर काम करने का अवसर मिल सकता है।',
+'मीन':'अपनी प्राथमिकताओं पर ध्यान दें और शांत रहें।'
+};
+document.getElementById('horoscopeResult').innerText=
+r?messages[r]:'अपनी राशि चुनें।';
 }
 </script>
-
 </body>
 </html>
