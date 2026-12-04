@@ -685,6 +685,18 @@ r?messages[r]:'अपनी राशि चुनें।';
 }
 
 </script>
-
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./sw.js")
+      .then(function () {
+        console.log("BHAVISHYA19 App Ready");
+      })
+      .catch(function (error) {
+        console.log("Service Worker Error:", error);
+      });
+  });
+}
+</script>
 </body>
 </html>
