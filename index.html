@@ -331,6 +331,30 @@ footer {
     </p>
   </section>
 
+<section class="section" id="horoscope">
+  <h2>🌟 आज का राशिफल – 12 राशियाँ</h2>
+  <p class="note">अपनी राशि चुनें और आज का राशिफल पढ़ें।</p>
+
+  <label>अपनी राशि चुनें</label>
+  <select id="rashiSelect" onchange="showHoroscope()">
+    <option value="">-- राशि चुनें --</option>
+    <option value="mesh">मेष ♈</option>
+    <option value="vrishabh">वृषभ ♉</option>
+    <option value="mithun">मिथुन ♊</option>
+    <option value="kark">कर्क ♋</option>
+    <option value="singh">सिंह ♌</option>
+    <option value="kanya">कन्या ♍</option>
+    <option value="tula">तुला ♎</option>
+    <option value="vrishchik">वृश्चिक ♏</option>
+    <option value="dhanu">धनु ♐</option>
+    <option value="makar">मकर ♑</option>
+    <option value="kumbh">कुंभ ♒</option>
+    <option value="meen">मीन ♓</option>
+  </select>
+
+  <div class="result" id="horoscopeResult"></div>
+</section>
+
   <section class="section" id="about">
     <h2>BHAVISHYA19 के बारे में</h2>
     <p style="line-height:1.8;text-align:center">
@@ -346,6 +370,42 @@ footer {
 </footer>
 
 <script>
+function showHoroscope() {
+  const rashi = document.getElementById("rashiSelect").value;
+  const result = document.getElementById("horoscopeResult");
+
+  const predictions = {
+    mesh: ["मेष राशि", "आज नए काम की शुरुआत के लिए अच्छा दिन है।", "धैर्य से काम लें।", "खर्च पर नियंत्रण रखें।"],
+    vrishabh: ["वृषभ राशि", "परिवार में सुखद वातावरण रह सकता है।", "काम में जल्दबाजी न करें।", "बचत पर ध्यान दें।"],
+    mithun: ["मिथुन राशि", "नई जानकारी और सीखने के अवसर मिल सकते हैं।", "बातचीत में स्पष्टता रखें।", "सोच-समझकर निर्णय लें।"],
+    kark: ["कर्क राशि", "परिवार के साथ समय बिताने का अवसर मिलेगा।", "भावनाओं में बहकर निर्णय न लें।", "अनावश्यक खर्च से बचें।"],
+    singh: ["सिंह राशि", "आत्मविश्वास के साथ काम करें।", "दूसरों की सलाह भी सुनें।", "योजना बनाकर खर्च करें।"],
+    kanya: ["कन्या राशि", "रुके हुए काम पूरे करने पर ध्यान दें।", "छोटी बातों की चिंता न करें।", "बजट का ध्यान रखें।"],
+    tula: ["तुला राशि", "साझेदारी और रिश्तों में संतुलन रखें।", "विवाद से दूर रहें।", "आर्थिक योजना पर ध्यान दें।"],
+    vrishchik: ["वृश्चिक राशि", "मेहनत का अच्छा परिणाम मिल सकता है।", "गुस्से पर नियंत्रण रखें।", "बड़े खर्च सोचकर करें।"],
+    dhanu: ["धनु राशि", "नई योजनाओं पर विचार करने का दिन है।", "अधूरी जानकारी पर भरोसा न करें।", "बचत को प्राथमिकता दें।"],
+    makar: ["मकर राशि", "काम में अनुशासन से लाभ मिलेगा।", "आराम के लिए भी समय निकालें।", "आर्थिक फैसले सोचकर लें।"],
+    kumbh: ["कुंभ राशि", "नए विचार काम आ सकते हैं।", "अपनी बात विनम्रता से रखें।", "निवेश से पहले जानकारी लें।"],
+    meen: ["मीन राशि", "रचनात्मक कामों में मन लग सकता है।", "जरूरी काम टालें नहीं।", "आय और खर्च का हिसाब रखें।"]
+  };
+
+  if (!rashi) {
+    result.style.display = "none";
+    return;
+  }
+
+  const p = predictions[rashi];
+
+  result.innerHTML =
+    "<h3>" + p[0] + "</h3>" +
+    "<b>आज का दिन:</b> " + p[1] + "<br>" +
+    "<b>सलाह:</b> " + p[2] + "<br>" +
+    "<b>धन:</b> " + p[3] +
+    "<p class='note'>यह सामान्य ज्योतिषीय मनोरंजन हेतु नमूना राशिफल है।</p>";
+
+  result.style.display = "block";
+}
+
 function reduceNumber(number) {
   while (number > 9 && number !== 11 && number !== 22) {
     number = String(number)
