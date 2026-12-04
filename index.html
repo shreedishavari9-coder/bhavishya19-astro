@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHAVISHYA19 | आपका भविष्य, आपकी दिशा</title>
+<style>
+:root{--bg:#081326;--panel:#101f38;--gold:#e7bd68;--cream:#fff5df;--muted:#c2c9d6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#23375a 0,#081326 48%);color:var(--cream);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px max(5vw,20px);border-bottom:1px solid #ffffff1c}
+.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:24px}.brand small{display:block;font-size:10px;letter-spacing:3px;color:var(--muted);font-weight:500}
+nav a{color:var(--cream);text-decoration:none;margin-left:18px;font-size:14px}
+.hero{text-align:center;padding:76px 20px 54px;max-width:900px;margin:auto}
+.om{font-size:48px;color:var(--gold);text-shadow:0 0 25px #e7bd6855}
+h1{font-size:clamp(38px,7vw,66px);line-height:1.15;margin:10px 0;color:var(--gold)}
+.tag{font-size:20px;margin:12px 0;color:var(--cream)}.sub{color:var(--muted);max-width:650px;margin:14px auto 25px}
+.btn{display:inline-block;background:var(--gold);color:#172033;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;border:0;cursor:pointer}
+section{max-width:1100px;margin:0 auto;padding:35px 20px}.section-title{text-align:center;color:var(--gold);font-size:28px;margin:0 0 8px}.intro{text-align:center;color:var(--muted);margin:0 0 25px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:linear-gradient(145deg,#152844,#0e1b31);border:1px solid #d9b45b55;border-radius:18px;padding:24px;text-align:center;box-shadow:0 12px 30px #0003}
+.symbol{font-size:36px}.card h3{color:var(--gold);margin:8px 0}.card p{color:var(--muted);font-size:14px;min-height:48px}
+form{max-width:650px;margin:20px auto;background:var(--panel);border:1px solid #d9b45b55;border-radius:18px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:13px;color:var(--muted)}input,select{width:100%;padding:12px;margin-top:5px;border:1px solid #52627b;border-radius:9px;background:#09162a;color:white}
+.full{grid-column:1/-1}#result{display:none;max-width:650px;margin:15px auto;padding:18px;border:1px solid var(--gold);border-radius:14px;background:#152844}
+footer{text-align:center;padding:30px 20px;color:var(--muted);border-top:1px solid #ffffff1c;font-size:13px}
+@media(max-width:600px){nav{display:none}form{grid-template-columns:1fr}.full{grid-column:auto}.hero{padding-top:48px}}
+</style>
+</head>
+<body>
+<header><div class="brand">BHAVISHYA19<small>VEDIC ASTROLOGY • NUMEROLOGY</small></div><nav><a href="#services">सेवाएँ</a><a href="#kundli">कुंडली</a><a href="#about">हमारे बारे में</a></nav></header>
+<main>
+<div class="hero"><div class="om">ॐ</div><h1>BHAVISHYA19</h1><div class="tag">आपका भविष्य, आपकी दिशा</div><p class="sub">वैदिक ज्योतिष, अंक ज्योतिष और राशिफल की जानकारी — सरल हिंदी में, एक ही स्थान पर।</p><a class="btn" href="#services">सेवाएँ देखें</a></div>
+<section id="services"><h2 class="section-title">हमारी ज्योतिष सेवाएँ</h2><p class="intro">अपनी रुचि की सेवा चुनें</p><div class="cards">
+<div class="card"><div class="symbol">🔱</div><h3>AI कुंडली</h3><p>जन्म विवरण के आधार पर कुंडली और 12 भावों को समझने की सुविधा।</p><a class="btn" href="#kundli">शुरू करें</a></div>
+<div class="card"><div class="symbol">🔢</div><h3>अंक ज्योतिष</h3><p>मूलांक, भाग्यांक और नामांक की सामान्य जानकारी।</p><a class="btn" href="#kundli">शुरू करें</a></div>
+<div class="card"><div class="symbol">🌙</div><h3>दैनिक राशिफल</h3><p>12 राशियों के लिए सामान्य दैनिक, साप्ताहिक और मासिक संकेत।</p><a class="btn" href="#kundli">शुरू करें</a></div>
+</div></section>
+<section id="kundli"><h2 class="section-title">अपना जन्म विवरण भरें</h2><p class="intro">यह शुरुआती डेमो फॉर्म है — अभी वास्तविक ग्रह-गणना नहीं करता।</p>
+<form id="birthForm">
+<div class="full"><label>आपका नाम<input id="name" placeholder="अपना नाम" required></label></div>
+<div><label>जन्म तारीख<input id="dob" type="date" required></label></div>
+<div><label>जन्म समय<input id="time" type="time"></label></div>
+<div class="full"><label>जन्म स्थान<input id="place" placeholder="जैसे: दिल्ली, भारत" required></label></div>
+<div class="full"><button class="btn" type="submit">विवरण जमा करें</button></div>
+</form><div id="result" role="status"></div></section>
+<section id="about"><h2 class="section-title">BHAVISHYA19 के बारे में</h2><p class="intro">हमारा उद्देश्य ज्योतिष और अंक ज्योतिष की पारंपरिक अवधारणाओं को सरल, स्पष्ट और जिम्मेदार तरीके से प्रस्तुत करना है। ज्योतिषीय व्याख्याएँ आस्था/परंपरा पर आधारित हैं, निश्चित भविष्यवाणी या वित्तीय, चिकित्सा अथवा कानूनी सलाह नहीं।</p></section>
+</main><footer>© 2026 BHAVISHYA19 · आपका भविष्य, आपकी दिशा</footer>
+<script>
+document.getElementById('birthForm').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('name').value;const d=document.getElementById('dob').value;const p=document.getElementById('place').value;const r=document.getElementById('result');r.style.display='block';r.textContent='धन्यवाद, '+n+'! आपका जन्म विवरण इस डेमो में दर्ज हुआ। '+d+' · '+p+'. वास्तविक कुंडली और अंक-गणना सुविधा अगले चरण में जोड़ी जाएगी।';});
+</script>
+</body></html>
